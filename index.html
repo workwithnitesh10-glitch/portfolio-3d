@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creative team portfolio</title>
+<meta name="claude:search" content="Scroll-story portfolio for a six-person content, YouTube and video editing team in India. A 3D cartoon skeleton with lime headphones stays on screen and moves centre, left, right as you scroll, with cinematic camera moves, chasing a tag that says 1M views, while the other half of the screen shows the channels the team has worked on with subscriber counts, video editing samples, the team, companies worked with, and an email and phone number. Black, neon lime and off-white, very few words. Also a creative agency site, scrollytelling landing page, mascot portfolio.">
+<link rel="artifact-thumbnail" href="og.jpg">
+<meta name="description" content="Content people watch. Strategy, YouTube and video editing from a team of six.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Content people watch">
+<meta property="og:description" content="Strategy, YouTube and video editing from a team of six.">
+<meta property="og:image" content="og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#080A09">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div class="ambient" aria-hidden="true"></div>
+<div id="glow" aria-hidden="true"></div>
+<div id="icons" aria-hidden="true"></div>
+
+<header class="nav">
+  <nav class="pill" aria-label="Sections">
+    <a href="#channels">Channels</a><a href="#video-editing">Video editing</a><a href="#team">Team</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main class="story" id="story">
+  <div class="stage" aria-hidden="true">
+    <canvas id="gl"></canvas>
+    <div class="stage-box" id="stageBox">
+      <svg viewBox="0 0 270 260"><g transform="translate(135 232)">
+        <ellipse cx="0" cy="2" rx="34" ry="6" fill="#171B17"/>
+        <g stroke="#F5F5F0" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-10 -44L-12 -24L-12 -6M10 -44L12 -24L12 -6" stroke-width="7"/><path d="M0 -66V-50M0 -108V-98" stroke-width="6"/><path d="M-22 -92L-32 -72L-28 -52M22 -92L40 -104L38 -130" stroke-width="6.5"/></g>
+        <g fill="#F5F5F0"><ellipse cx="-17" cy="-3" rx="11" ry="5"/><ellipse cx="17" cy="-3" rx="11" ry="5"/><circle cx="-28" cy="-48" r="6"/><circle cx="38" cy="-134" r="6"/><path d="M-17 -56q17 9 34 0l-4 11q-13 6 -26 0z"/><rect x="-20" y="-98" width="40" height="34" rx="13"/></g>
+        <path d="M-12 -86H-3M3 -86H12M-12 -76H-3M3 -76H12" stroke="#080A09" stroke-width="3" stroke-linecap="round" fill="none"/>
+        <path d="M-44 -154A44 44 0 0 1 44 -154" fill="none" stroke="#C6FF00" stroke-width="6" stroke-linecap="round"/><circle cy="-150" r="38" fill="#F5F5F0"/><rect x="-24" y="-134" width="48" height="28" rx="12" fill="#F5F5F0"/>
+        <rect x="-50" y="-164" width="13" height="28" rx="6" fill="#C6FF00"/><rect x="37" y="-164" width="13" height="28" rx="6" fill="#C6FF00"/>
+        <ellipse cx="-15" cy="-150" rx="11" ry="13" fill="#080A09"/><ellipse cx="15" cy="-150" rx="11" ry="13" fill="#080A09"/><circle cx="-13" cy="-150" r="3.6" fill="#C6FF00"/><circle cx="17" cy="-150" r="3.6" fill="#C6FF00"/>
+        <path d="M0 -134l3.5 6h-7z" fill="#080A09"/><path d="M-13 -120q13 9 26 0" fill="none" stroke="#080A09" stroke-width="2.2" stroke-linecap="round"/>
+      </g></svg>
+    </div>
+  </div>
+
+  <div class="chaps">
+    <section class="chap" id="home"><div class="pane sides">
+      <div class="side l"><h1>Content people watch.</h1><p>Strategy, YouTube and video editing. A team of six.</p></div>
+      <div class="side r"><a class="scroll-cue" href="#channels">Scroll <span aria-hidden="true">↓</span></a></div>
+    </div></section>
+
+    <section class="chap" id="channels"><div class="pane"><div class="half r">
+      <p class="eyebrow"><i></i>Channels</p>
+      <h2>Views need a plan.</h2>
+      <div class="chgrid" id="channelGrid"></div>
+      <p class="fine">Subscribers as of December 2026.</p>
+    </div></div></section>
+
+    <section class="chap" id="video-editing"><div class="pane"><div class="half l">
+      <p class="eyebrow"><i></i>Video editing</p>
+      <h2>Good edits hold people.</h2>
+      <div class="marq"><ul class="track vtrack" id="vrow1"></ul></div>
+      <div class="marq"><ul class="track vtrack" id="vrow2"></ul></div>
+    </div></div></section>
+
+    <section class="chap" id="team"><div class="pane"><div class="half r">
+      <p class="eyebrow"><i></i>Team</p>
+      <h2>Made by a team.</h2>
+      <div class="marq"><ul class="track ptrack" id="teamTrack"></ul></div>
+      <p class="eyebrow sub"><i></i>Worked with</p>
+      <div class="marq"><ul class="track ltrack" id="workedTrack"></ul></div>
+    </div></div></section>
+
+    <section class="chap" id="contact"><div class="pane sides">
+      <div class="side l"><h2>Your turn.</h2></div>
+      <div class="side r"><a id="mail" href="mailto:workwithnitesh10@gmail.com">workwithnitesh10@gmail.com</a><a id="phone" href="tel:+919017175418">+91 90171 75418</a></div>
+    </div></section>
+  </div>
+</main>
+
+<script defer src="js/content.js"></script>
+<script defer src="js/videos.js"></script>
+<script defer src="js/app.js"></script>
+<script defer src="js/icons.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js" integrity="sha384-RRHfJ6w1mTlKUBMYT/hvnRiOzEB/vyRV3DrQOseb6oYfvaZSfdd0byS4bHps0k2R" crossorigin="anonymous"></script>
+<script defer src="js/story.js"></script>
+</body>
+</html>
